@@ -151,24 +151,27 @@
          that don't have a Ghost post/page/tag context for {{ghost_head}} to draw from). --}}
     {{#block "meta_description"}}{{/block}}
 
-    {{!-- Fallback og:image and twitter:image when the current post/page has no feature_image,
-         or when there is no post/page context at all (custom routes, tag pages without feature_image).
-         When Ghost {{ghost_head}} also emits these (because feature_image IS set), it's fine —
-         {{ghost_head}} runs after this so its value wins for crawlers that pick the last occurrence,
-         and we explicitly skip emitting our own when the context already has a feature_image. --}}
+    {{!-- Fallback og:image and twitter:image, only when the page has no image of its own.
+         The image fields live inside the post or tag object, not at the root of the layout:
+         read them through {{#post}} and {{#tag}}. Crawlers keep the FIRST og:image, so the
+         default must never come before the pair that {{ghost_head}} writes for the page. --}}
     {{#is "post, page"}}
-        {{#unless feature_image}}
-            <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
-            <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
-            <meta name="twitter:card" content="summary_large_image">
-        {{/unless}}
-    {{else}}
-        {{#is "tag"}}
-            {{#unless feature_image}}
+        {{#post}}
+            {{#unless feature_image}}{{#unless og_image}}{{#unless twitter_image}}
                 <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
                 <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
                 <meta name="twitter:card" content="summary_large_image">
-            {{/unless}}
+            {{/unless}}{{/unless}}{{/unless}}
+        {{/post}}
+    {{else}}
+        {{#is "tag"}}
+            {{#tag}}
+                {{#unless feature_image}}{{#unless og_image}}{{#unless twitter_image}}
+                    <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
+                    <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
+                    <meta name="twitter:card" content="summary_large_image">
+                {{/unless}}{{/unless}}{{/unless}}
+            {{/tag}}
         {{else}}
             <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
             <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
