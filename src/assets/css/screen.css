@@ -411,6 +411,31 @@ body[class*=" gh-font-heading"]:not(.gh-font-heading-fira-sans):not(.gh-font-hea
     @apply max-h-[40px];
 }
 
+/* The brand mark: the flower of the icon of the site, alone, 28 px, beside
+   the name. Turquoise #00787d on a light bar (5.3:1); #3ecbcc on a dark bar,
+   that is when the header takes the accent color (7:1 or more). */
+.gh-brand-flower {
+    @apply block shrink-0;
+    fill: #00787d;
+}
+
+:is(.gh-navigation).has-accent-color .gh-brand-flower,
+:root.has-light-text .gh-brand-flower {
+    fill: #3ecbcc;
+}
+
+.gh-navigation-title {
+    @apply min-w-0 leading-tight whitespace-nowrap;
+}
+
+/* On a phone the header stays on one line: a smaller mark, a tighter gap. */
+@media (max-width: 767px) {
+    .gh-brand-flower {
+        width: 21px;
+        height: 21px;
+    }
+}
+
 .gh-navigation-menu {
     @apply flex items-center gap-6;
 }
@@ -633,7 +658,8 @@ body[class*=" gh-font-heading"]:not(.gh-font-heading-fira-sans):not(.gh-font-hea
     }
 
     #gh-navigation .gh-navigation-logo {
-        font-size: 2.2rem;
+        /* One line from 320 px: the name shrinks with the width, 22 px at most. */
+        font-size: clamp(1.8rem, 6vw, 2.2rem);
     }
 
     #gh-navigation .gh-navigation-menu,
