@@ -16,7 +16,7 @@
  *     host       production | preview
  *
  * Noise limits: browser-extension violations are ignored; one event per
- * directive + blocked + page per browser session; at most 5 events per page
+ * directive + blocked per browser session (the page of the first one is sent); at most 5 events per page
  * view. Nothing is sent when Plausible is not loaded. Never throws.
  *
  * ES5 only: gulp-uglify chokes on ES6.
@@ -80,7 +80,7 @@
                 page: location.pathname.slice(0, MAX_LENGTH),
                 host: /(^|\.)dsebastien\.net$/.test(location.hostname) ? 'production' : 'preview'
             };
-            var key = props.directive + '|' + props.blocked + '|' + props.page;
+            var key = props.directive + '|' + props.blocked;
             if (!props.directive || seen[key] || remembered(key)) {
                 return;
             }
