@@ -4,7 +4,8 @@
 
     Parameters:
     * email_field_id (required) — unique ID for the email input
-    * variant (optional) — "obsidian" | "checklist" | default (obsidian)
+    * variant (optional) — "obsidian" | "checklist" | "ai-ready-starter" (button to its own page,
+      no form) | default (obsidian)
 --}}
 {{#match variant "checklist"}}
 <section class="lead-magnet">
@@ -16,6 +17,16 @@
         {{> "email-subscription" email_field_id=email_field_id}}
     </div>
     <p class="lead-magnet-note">{{@custom.stat_newsletter_members}} readers. No spam. Unsubscribe anytime.</p>
+</section>
+{{else match variant "ai-ready-starter"}}
+<section class="lead-magnet">
+    <div class="lead-magnet-inner">
+        <div class="lead-magnet-text">
+            <h3 class="lead-magnet-title">Free: AI Ready Starter</h3>
+            <p class="lead-magnet-desc">A setup guide and four skills, so that your AI follows the rules of your Obsidian vault.</p>
+        </div>
+        <a class="gh-button" href="/free-ai-ready-starter/" data-cta="lead-magnet-ai-ready-starter">Get it for free</a>
+    </div>
 </section>
 {{else}}
 <section class="lead-magnet">

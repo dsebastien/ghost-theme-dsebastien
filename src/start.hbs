@@ -2,13 +2,13 @@
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 
 {{#contentFor "meta_description"}}
-<meta name="description" content="New here? Start with Sébastien Dubois's best resources on knowledge management, productivity, AI, and building reliable creator systems.">
+<meta name="description" content="New here? Put AI to work on what you know. Sébastien Dubois's free five-layer path through AI, knowledge management and Obsidian.">
 {{/contentFor}}
 
 <main class="gh-main start-page">
     <article class="gh-article">
         <header class="gh-article-header gh-canvas">
-            <h1 class="gh-article-title is-title !text-center">Your Operating System for Knowledge Mastery</h1>
+            <h1 class="gh-article-title is-title !text-center" style="text-wrap:balance">Put AI to Work on What You Know</h1>
         </header>
 
         {{!-- Structured-data delta (3.2): HowTo (5 layers) + LearningResource +
@@ -18,7 +18,7 @@
         <section class="gh-content gh-canvas is-body">
             <!-- Hero -->
             <section class="hero">
-                <p>Five areas that build on each other, turning information chaos into a complete creator system. Each layer strengthens the next, so your knowledge compounds over time.</p>
+                <p>AI gives much better results when it can read good notes. Here's how to get there, in five layers. Each one makes your knowledge easier to use, for you and for your AI agents.</p>
 
                 <div class="hero-stats">
                     <span>{{@custom.stat_newsletter_members}} newsletter members</span>
@@ -36,15 +36,15 @@
                  diagram, so answer engines can lift the framework definition. --}}
             <section class="answer-block">
                 <h2>What is knowledge mastery?</h2>
-                <p><strong>Knowledge mastery</strong> is the ability to reliably turn information into understanding, and understanding into output. It's what happens when note-taking stops being a graveyard of saved links and becomes a system that compounds, where everything you capture is connected, retrievable, and reusable. It isn't about a specific app; it's a progression through five layers: <strong>Foundation</strong> (why it matters), <strong>System</strong> (your tools and structure), <strong>Practice</strong> (turning information into insight), <strong>Application</strong> (using it at work and in life), and <strong>Creation</strong> (turning knowledge into content and products). Each layer builds on the one before it. Start at the foundation and grow at your own pace: within weeks you'll have a working system, and within months a knowledge engine that makes you faster, clearer, and more creative.</p>
+                <p><strong>Knowledge mastery</strong> is the ability to reliably turn information into understanding, and understanding into output. It's what happens when note-taking stops being a graveyard of saved links and becomes a system that compounds, where everything you capture is connected and easy to use again, by you and by your AI agents. It works with the app you like and it has five layers: <strong>Foundation</strong> (why it matters), <strong>System</strong> (your tools and structure), <strong>Practice</strong> (turning information into knowledge), <strong>Application</strong> (using it at work and in life), and <strong>Creation</strong> (turning knowledge into content and products). Each layer builds on the one before it, and each one gives your AI more to work with. Start at the foundation and grow at your own pace.</p>
             </section>
 
-            <!-- Builder OS Framework Visual -->
+            <!-- Five layers visual -->
             <section class="builder-os-visual">
                 <h2>The Five Layers of Knowledge Mastery</h2>
                 {{> "components/layer-stack" variant="full"}}
-                <p class="builder-os-note">Builder OS is the complete creator operating system I'm building. Each area below gives you free resources and accelerators to master that layer.</p>
-                <p class="builder-os-cta">Want the complete system? <a href="https://www.dsebastien.net/join-the-knowii-community-and-fix-your-information-overload-problem/">Join the Knowii Community</a></p>
+                <p class="builder-os-note">Each layer below gives you free articles, and a way to go faster if you want one.</p>
+                <p class="builder-os-cta">Want help along the way? <a href="https://www.dsebastien.net/join-the-knowii-community-and-fix-your-information-overload-problem/">Join the Knowii Community</a></p>
             </section>
 
             <!-- Lead magnet -->
@@ -73,6 +73,7 @@
                     </div>
 
                     <p><strong>What You'll Learn:</strong> The core principles and importance of a Personal Knowledge Management system, why it matters and how it shapes your ability to learn, think, and create.</p>
+                    <p><strong>What Your AI Gets:</strong> The basics about you: who you are, what you work on, and what matters to you.</p>
 
                     <section class="home-strips">
                         {{> "components/topic-section"
@@ -120,6 +121,7 @@
                     </div>
 
                     <p><strong>What You'll Learn:</strong> How to select the right tools, apply proven organizational frameworks, and create a system that captures everything important without adding complexity.</p>
+                    <p><strong>What Your AI Gets:</strong> One place to read, with a structure it can follow.</p>
 
                     <section class="home-strips">
                         {{> "components/topic-section"
@@ -167,6 +169,7 @@
                     </div>
 
                     <p><strong>What You'll Learn:</strong> How to process information effectively, connect ideas, build workflows, and unlock creative insights that would otherwise remain hidden.</p>
+                    <p><strong>What Your AI Gets:</strong> Notes in your own words, linked to each other. That's far more useful to it than a pile of saved articles.</p>
 
                     <section class="home-strips">
                         {{> "components/topic-section"
@@ -227,6 +230,7 @@
                     </div>
 
                     <p><strong>What You'll Learn:</strong> How to leverage your knowledge system to overcome complex challenges, advance your career, and maintain balance.</p>
+                    <p><strong>What Your AI Gets:</strong> Your projects, your goals and your decisions, so it can help with the work in front of you.</p>
 
                     <section class="home-strips">
                         {{> "components/topic-section"
@@ -284,6 +288,7 @@
                     </div>
 
                     <p><strong>What You'll Learn:</strong> How to leverage your knowledge system to consistently create valuable content, build creative momentum, and share your expertise with the world.</p>
+                    <p><strong>What Your AI Gets:</strong> Your ideas and your writing style, so a first draft sounds like you.</p>
 
                     <section class="home-strips">
                         {{> "components/topic-section"
@@ -300,24 +305,6 @@
                             seeAllUrl="/pillars/creator-systems/"
                             limit=3}}
                     </section>
-
-                    <!-- Builder OS Teaser -->
-                    <div class="builder-os-teaser">
-                        <h4>Builder OS: The Complete Creator Operating System</h4>
-                        <p>Builder OS is the system I'm building to help creators go from scattered ideas to consistent output. It connects all five layers into one integrated operating system:</p>
-                        <ol>
-                            <li><strong>Capture Engine</strong> &mdash; Never lose an idea again</li>
-                            <li><strong>Knowledge Graph</strong> &mdash; Connect ideas across domains</li>
-                            <li><strong>Content Pipeline</strong> &mdash; From notes to published content</li>
-                            <li><strong>Learning System</strong> &mdash; Structured skill acquisition</li>
-                            <li><strong>Project OS</strong> &mdash; Ship projects consistently</li>
-                            <li><strong>Reflection Engine</strong> &mdash; Periodic reviews and growth tracking</li>
-                            <li><strong>Community Layer</strong> &mdash; Collaborate and learn together</li>
-                            <li><strong>AI Integration</strong> &mdash; AI-augmented knowledge workflows</li>
-                        </ol>
-                        <p>Builder OS is in active development. Join the Knowii Community for early access and to shape the system.</p>
-                        <a href="https://www.dsebastien.net/join-the-knowii-community-and-fix-your-information-overload-problem/" class="btn-product">Get Early Access &rarr;</a>
-                    </div>
 
                     {{> "components/offer-card" topic="start-creation"
                         heading="Ready to go deeper? Turn AI into your personal writing assistant:"

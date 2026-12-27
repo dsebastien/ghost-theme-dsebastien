@@ -58,7 +58,7 @@
             },
             "stat_community_members": {
                 "type": "text",
-                "default": "500+"
+                "default": "600+"
             },
             "stat_years_expertise": {
                 "type": "text",
