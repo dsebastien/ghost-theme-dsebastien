@@ -1,0 +1,9 @@
+{{!-- Title and image for shared links. Params: title, picture (src/assets/images/share-<picture>.png, made by documentation/share-images/render.mjs).
+     Crawlers keep the first pair, and ghost_head writes the site name after this one. --}}
+<meta property="og:title" content="{{title}} - Sébastien Dubois">
+<meta name="twitter:title" content="{{title}} - Sébastien Dubois">
+<meta property="og:image" content="{{@site.url}}/assets/images/share-{{picture}}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="{{@site.url}}/assets/images/share-{{picture}}.png">
+<meta name="twitter:card" content="summary_large_image">

@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="Article Series and Multi-Part Guides"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="Article Series and Multi-Part Guides" picture="series"}}
+{{/contentFor}}
 {{!-- /series/ index (articles plan Tier 2.5). Lists every series with its
      ordered parts, reusing the series-strip renderer (currentId="" so no part
      is marked current). Driven by the same per-series list as series-nav.hbs;

@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="Articles on Software Development (RSS)"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="Articles on Software Development (RSS)" picture="feeds-dev"}}
+{{/contentFor}}
 {{!-- Channel: /feeds/dev/ — RSS feed at /feeds/dev/rss/ (see configuration/routes.yaml) --}}
 
 {{#contentFor "meta_description"}}
