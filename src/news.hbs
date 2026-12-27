@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="News, Short Notes, and Quick Updates"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="News, Short Notes, and Quick Updates" picture="news"}}
+{{/contentFor}}
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 
 {{#contentFor "meta_description"}}

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+body { gap: 48px; }
+h1 { max-width: 660px; font-size: 60px; line-height: 1.4; text-wrap: balance; }
+h1 .mark { -webkit-box-decoration-break: clone; box-decoration-break: clone; margin-left: 0; }
+h1.small { max-width: 580px; font-size: 52px; }
+.by { white-space: nowrap; }
+.ring { width: 340px; height: 340px; border-radius: 50%; padding: 12px; background: conic-gradient(#e5007d 0 25%, #fff 0 50%, #e5007d 0 75%, #fff 0); flex: none; }
+.icon { width: 100%; height: 100%; border-radius: 50%; background: #37404c; display: flex; align-items: center; justify-content: center; font-size: 150px; line-height: 1; }
+.layers { width: 420px; display: flex; flex-direction: column; align-items: center; gap: 14px; flex: none; }
+.layers div { height: 64px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 700; background: #5b6b7d; }
+.layers .on { background: #e5007d; }
+</style>
+<body><div><h1></h1><p class="by"><b>Sébastien Dubois</b> · dsebastien.net<span></span></p></div><div id="side"></div>
+<script>
+function show(p) {
+    const h = document.querySelector('h1'); h.textContent = ''; h.className = p.layer === undefined ? '' : 'small'
+    if (p.before) h.append(p.before + ' ')
+    const m = document.createElement('span'); m.className = 'mark'; m.textContent = p.mark; h.append(m)
+    if (p.layer !== undefined || p.name === 'now') h.append(document.createElement('br'))
+    if (p.after) h.append(' ' + p.after)
+    document.querySelector('.by span').textContent = p.by
+    const names = ['Creation', 'Application', 'Practice', 'System', 'Foundation']
+    document.getElementById('side').outerHTML = p.layer === undefined
+        ? `<div id="side" class="ring"><div class="icon">${p.icon}</div></div>`
+        : `<div id="side" class="layers">${names.map((n, i) => `<div class="${4 - i === p.layer ? 'on' : ''}" style="width:${220 + i * 50}px">${n}</div>`).join('')}</div>`
+    const box = document.body.firstElementChild.getBoundingClientRect(), side = document.getElementById('side').getBoundingClientRect()
+    return { over: box.right + 40 > side.left || document.body.scrollHeight > 630 || box.height > 540, lines: Math.round(h.getBoundingClientRect().height / 79) }
+}
+</script></body></html>

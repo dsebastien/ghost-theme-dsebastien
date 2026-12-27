@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="Browse Articles by Topic"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="Browse Articles by Topic" picture="tags"}}
+{{/contentFor}}
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 {{!--
     /tags/ hub (articles plan Tier 1.2): main topics up top (mirroring the

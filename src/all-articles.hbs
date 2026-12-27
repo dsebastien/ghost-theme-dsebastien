@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="All Articles, Newest First"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="All Articles, Newest First" picture="all-articles"}}
+{{/contentFor}}
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 {{!-- Channel: /all-articles/ (filter: tag:blog — see configuration/routes.yaml).
      Complete, natively-paginated index of every article. Now a scannable card

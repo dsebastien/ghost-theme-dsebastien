@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="RSS Feeds for the Blog and Newsletter"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="RSS Feeds for the Blog and Newsletter" picture="feeds"}}
+{{/contentFor}}
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 {{!-- Static directory page (route /feeds/, see configuration/routes.yaml) listing every RSS feed. --}}
 

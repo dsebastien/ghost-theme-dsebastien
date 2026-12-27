@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="Articles on PKM and Note-Taking (RSS)"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="Articles on PKM and Note-Taking (RSS)" picture="feeds-pkm"}}
+{{/contentFor}}
 {{!-- Channel: /feeds/pkm/ — RSS feed at /feeds/pkm/rss/ (see configuration/routes.yaml) --}}
 
 {{#contentFor "meta_description"}}

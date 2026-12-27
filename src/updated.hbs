@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="Recently Updated Articles and Guides"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="Recently Updated Articles and Guides" picture="updated"}}
+{{/contentFor}}
 {{!-- The tag above means: insert everything in this file into the body of the default.hbs template --}}
 {{!-- Channel: /updated/ (filter: tag:blog + updated_at after the 2026-06 re-timestamp
      cutoff, order: updated_at desc — see configuration/routes.yaml). A "recently

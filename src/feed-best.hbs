@@ -1,4 +1,8 @@
 {{!< default}}
+{{#contentFor "meta_title"}}{{> "components/page-title" title="My Best Articles (RSS)"}}{{/contentFor}}
+{{#contentFor "share_image"}}
+{{> "components/share-tags" title="My Best Articles (RSS)" picture="feeds-best"}}
+{{/contentFor}}
 {{!-- Channel: /feeds/best/ — RSS feed at /feeds/best/rss/ (see configuration/routes.yaml) --}}
 
 {{#contentFor "meta_description"}}
