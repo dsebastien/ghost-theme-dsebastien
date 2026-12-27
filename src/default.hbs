@@ -173,9 +173,20 @@
                 {{/unless}}{{/unless}}{{/unless}}
             {{/tag}}
         {{else}}
-            <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
-            <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
-            <meta name="twitter:card" content="summary_large_image">
+            {{#is "home"}}
+                {{!-- ghost_head writes the pair of the home page when Ghost Admin has a social image. --}}
+                {{#unless @site.og_image}}
+                    <meta property="og:image" content="{{@site.url}}/assets/images/share-home.png">
+                    <meta name="twitter:image" content="{{@site.url}}/assets/images/share-home.png">
+                    <meta name="twitter:card" content="summary_large_image">
+                {{/unless}}
+            {{else}}
+                {{#block "share_image"}}
+                    <meta property="og:image" content="{{@site.url}}/assets/images/cover_image_default.png">
+                    <meta name="twitter:image" content="{{@site.url}}/assets/images/cover_image_default.png">
+                    <meta name="twitter:card" content="summary_large_image">
+                {{/block}}
+            {{/is}}
         {{/is}}
     {{/is}}
 

@@ -1,0 +1,8 @@
+@font-face { font-family: 'Noto Sans Local'; src: local('Noto Sans Bold'), local('NotoSans-Bold'); font-weight: 700; }
+@font-face { font-family: 'Noto Sans Local'; src: local('Noto Sans'), local('NotoSans-Regular'); font-weight: 400; }
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; background: #37404c; color: #fff; font-family: 'Noto Sans Local', 'Noto Sans', sans-serif; display: flex; align-items: center; justify-content: space-between; padding: 0 72px; }
+h1 { font-size: 64px; line-height: 1.32; font-weight: 700; letter-spacing: -0.5px; }
+.mark { background: #e5007d; border-radius: 16px; padding: 0 16px; margin-left: -4px; }
+.by { margin-top: 40px; font-size: 28px; font-weight: 400; }
+.by b { font-weight: 700; }
