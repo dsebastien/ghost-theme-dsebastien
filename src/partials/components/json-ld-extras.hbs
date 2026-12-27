@@ -11,7 +11,7 @@
     GEO note: Google retired FAQ/HowTo *rich results* in 2023, so these earn no
     SERP enhancement — they are kept purely as machine-readable signals for
     answer engines (ChatGPT/Perplexity/AI Overviews) that parse schema.org JSON.
-    Keep the FAQ Q&A text in sync with home.hbs's 7 <details>; keep the HowTo
+    Keep the FAQ Q&A text in sync with home.hbs's 9 <details>; keep the HowTo
     steps + anchors in sync with start.hbs's #area-* sections.
 --}}
 {{#match page "home"}}
@@ -26,7 +26,7 @@
             "alternateName": "DeveloPassion SRL",
             "url": "https://developassion.be",
             "logo": "{{asset "assets/images/developassion-logo-stacked-aurora.png"}}",
-            "description": "DeveloPassion helps creators, leaders, and knowledge workers build AI-powered knowledge systems that turn information overload into consistent output.",
+            "description": "DeveloPassion helps creators, leaders, and knowledge workers put AI to work on top of their own notes, with AI agents, knowledge management and Obsidian.",
             "founder": { "@id": "https://www.dsebastien.net/#person" },
             "sameAs": [
                 "https://www.store.dsebastien.net",
@@ -56,6 +56,16 @@
     "mainEntity": [
         {
             "@type": "Question",
+            "name": "I already use ChatGPT/AI. Why do I need this?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Because it knows very little about you. You get fast answers, and then you spend your time adding what's missing: YOUR context, YOUR projects, YOUR standards. Write that down once, in notes your AI can read, and the same AI gives you much better work. And you keep the AI you already use." }
+        },
+        {
+            "@type": "Question",
+            "name": "I don't have notes yet. Can I start with AI?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Start with one note: who you are, what you're working on, and how you like things done. Give it to your AI, ask your usual question, and compare the answers. Then add a note each time you catch yourself explaining something twice. Start simple; your system grows from there." }
+        },
+        {
+            "@type": "Question",
             "name": "I don't have time to learn a new system",
             "acceptedAnswer": { "@type": "Answer", "text": "That's exactly why you need one. A good system saves you time; it doesn't add to your workload. Most people reclaim hours per week once they stop searching, re-reading, and reinventing. Start with 15 minutes a day. You'll feel the difference within a week." }
         },
@@ -67,12 +77,12 @@
         {
             "@type": "Question",
             "name": "Is this only for Obsidian users?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. The principles, frameworks, and mental models I teach work with ANY tool. I use Obsidian and recommend it, but the core ideas apply whether you use Notion, Logseq, Apple Notes, or pen and paper. The system matters more than the tool." }
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The principles, frameworks, and mental models I teach work with ANY tool. I use Obsidian and recommend it, because the notes are plain files on your own computer and AI agents can read them directly. With Notion, Logseq, or Apple Notes, check how your AI gets to your notes. Pen and paper still works for thinking. Your AI just won't see it." }
         },
         {
             "@type": "Question",
-            "name": "I already use ChatGPT/AI. Why do I need this?",
-            "acceptedAnswer": { "@type": "Answer", "text": "AI without a knowledge system is like a sports car without a road. You get fast answers but no compounding value. When you combine AI with a well-organized knowledge base, it becomes a true thinking partner. One that knows YOUR context, YOUR projects, YOUR ideas. That's where the real leverage is." }
+            "name": "Does AI get to see all my private notes?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Only what you give it access to. I keep my notes as files on my own computer, so I choose what an AI tool can read. Keep one thing in mind: with a cloud AI like ChatGPT or Claude, what it reads goes to that company's servers. So keep sensitive notes out of its reach, or use a model that runs on your own machine." }
         },
         {
             "@type": "Question",
@@ -147,8 +157,8 @@
         {
             "@type": "LearningResource",
             "@id": "https://www.dsebastien.net/start/#guide",
-            "name": "Your Operating System for Knowledge Mastery",
-            "description": "A free, five-layer guide to building a Personal Knowledge Management system, from information overload to consistent output.",
+            "name": "Put AI to Work on What You Know",
+            "description": "A free, five-layer guide to putting AI to work on what you know, by building a Personal Knowledge Management system that your AI agents can read.",
             "url": "https://www.dsebastien.net/start/",
             "learningResourceType": "Guide",
             "educationalLevel": "Beginner",
