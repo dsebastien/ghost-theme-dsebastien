@@ -1665,6 +1665,10 @@ unless a heading is the very first element in the post content */
     @apply mt-2;
 }
 
+.gh-content ol:not([class]) {
+    list-style-type: decimal;
+}
+
 .gh-content ol ol li {
     list-style-type: lower-alpha;
 }
